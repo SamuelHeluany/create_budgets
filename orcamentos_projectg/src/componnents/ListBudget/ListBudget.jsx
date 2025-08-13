@@ -4,6 +4,7 @@ const ListBudget = () => {
   return (
 
     <div className="budgets">
+        <h1>Orçamentos:</h1>
         <div className="budgetInfos">
             <p>Nome: Samuel</p>
             <p>Email: teste@ig.com</p>
