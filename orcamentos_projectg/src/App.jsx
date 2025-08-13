@@ -1,12 +1,16 @@
-import { useState } from 'react'
 import './App.css'
+import CreateBudget from './componnents/CreateBudget/CreateBudget'
+import ListBudget from './componnents/ListBudget/ListBudget'
 
 function App() {
   
 
   return (
     <>
-      <h1>TESTE</h1>
+      <div className="appContainer">
+      <CreateBudget />
+      <ListBudget />
+      </div>
     </>
   )
 }
