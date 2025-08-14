@@ -12,11 +12,6 @@ const ListBudget = () => {
         message: ''
     }])
 
-    const inputName = useRef()
-    const inputEmail = useRef()
-    const inputMessage = useRef()
-
-
     const getBudgets = async () => {
         const response = await api.get('/orcamentos/listar-orcamento')
         const budget = response.data.map(item => {
