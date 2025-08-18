@@ -39,8 +39,10 @@ const ListBudget = () => {
         getBudgets()
     }, [])
     return (
-
-        <div className="budgets">
+        <>
+        {budgets.length > 0 ? 
+            (
+                 <div className="budgets">
             <h1>Orçamentos:</h1>
             {budgets.map((budgetInfo) => (
                 <div className="budgetInfos" key={budgetInfo.id}>
@@ -48,11 +50,20 @@ const ListBudget = () => {
                     <p>Email: {budgetInfo.email}</p>
                     <p>Data do cadastro: {budgetInfo.create}</p>
                     <p>Mensagem: {budgetInfo.message}</p>
-                    <button onClick={() => deleteBudget(budgetInfo.id)}>DELETE</button>
+                    <button onClick={() => deleteBudget(budgetInfo.id)}>DELETAR ORÇAMENTO</button>
                 </div>
-            ))}
 
-        </div>
+            ))}
+        </div>   
+            )
+        :
+        
+            (
+                    <></>
+            )
+}
+</>
+        
     )
 }
 

@@ -1,7 +1,7 @@
 .appContainer {
     height: 100vh;
     display:flex;
-    flex-direction: column;
+    gap: 2rem;
     justify-content: center;
     align-items: center;
 }
