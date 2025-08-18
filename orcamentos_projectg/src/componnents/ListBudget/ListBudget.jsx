@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'react'
+import { useEffect, useState } from 'react'
 import './ListBudget.css'
 import api from '../../services/api'
 
@@ -27,9 +27,12 @@ const ListBudget = () => {
             }
         })
         setBudgets(budget)
+        getBudgets()
+    }
 
-        console.log(budget)
-
+    const deleteBudget = async (id) => {
+        await api.delete(`/orcamentos/${id}`)
+        getBudgets()
     }
 
     useEffect(() => {
@@ -45,6 +48,7 @@ const ListBudget = () => {
                     <p>Email: {budgetInfo.email}</p>
                     <p>Data do cadastro: {budgetInfo.create}</p>
                     <p>Mensagem: {budgetInfo.message}</p>
+                    <button onClick={() => deleteBudget(budgetInfo.id)}>DELETE</button>
                 </div>
             ))}
 
