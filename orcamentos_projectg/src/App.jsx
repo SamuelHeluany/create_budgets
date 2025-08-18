@@ -7,10 +7,15 @@ function App() {
 
   return (
     <>
-      <div className="appContainer">
+    <div className="container">
+        <div className="createContainer">
       <CreateBudget />
-      <ListBudget />
       </div>
+      <div className="listContainer">
+        <ListBudget />
+      </div>
+    </div>
+      
     </>
   )
 }

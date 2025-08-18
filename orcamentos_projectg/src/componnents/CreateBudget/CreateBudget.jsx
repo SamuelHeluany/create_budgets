@@ -30,7 +30,7 @@ const CreateBudget = () => {
         inputMessage.current.value = '' 
     }
     return (
-        <div className="container">
+        <div className="containerForm">
             <h1>Cadastro de orçamento:</h1>
             <form>
                 <input ref={inputName} type="text" placeholder="Nome" required/>

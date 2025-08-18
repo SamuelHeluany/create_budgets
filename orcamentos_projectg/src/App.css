@@ -1,7 +1,23 @@
-.appContainer {
-    height: 100vh;
-    display:flex;
-    gap: 2rem;
+.container {
+    display: flex;
     justify-content: center;
     align-items: center;
+    gap: 2rem;
 }
+
+.createContainer  {
+    background-color: rgb(66, 73, 97);
+    width: 50rem;
+    height: 50rem;
+    border-radius: 2rem;
+    margin-top: 5rem;
+}
+
+.listContainer {
+    display: grid;
+    width: 50rem;
+    height: 50rem;
+    margin-top: 5rem;
+}
+
+
